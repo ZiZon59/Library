@@ -1,0 +1,30 @@
+# Machine-specific settings and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.pem
+*.key
+*.pfx
+*.p12
+.ssh/
+.codex/
+auth.json
+credentials.json
+secrets.*
+
+# OS, editors and generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+target/
+node_modules/
+dist/
