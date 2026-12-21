@@ -1,17 +1,17 @@
 # Library
 
-[스킬 모음](skills/)에서 필요한 스킬을 골라 사용하세요. 새 스킬은 `skills/분류/스킬명/`에 추가합니다.
+[스킬 모음](skills/)에서 필요한 스킬을 골라 사용하세요. 새 스킬은 `skills/<스킬명>/` 폴더에 `SKILL.md`와 관련 자료를 함께 넣습니다.
 
-| 분류 | 스킬 | 용도 |
-| --- | --- | --- |
-| Rust | [egui-design-system](skills/rust/egui-design-system/) | egui 앱의 화면 구성, 테마 설계, UI 검토 |
+| 스킬 | 용도 |
+| --- | --- |
+| [egui-design-system](skills/egui-design-system/) | Rust egui 앱의 화면 구성, 테마 설계, UI 검토 |
 
 ## Hermes에 설치하기
 
 아래 요청을 복사해 Hermes에 붙여 넣으세요.
 
 ```text
-https://github.com/ZiZon59/Library/tree/main/skills/rust/egui-design-system
+https://github.com/ZiZon59/Library/tree/main/skills/egui-design-system
 위 폴더의 egui-design-system 스킬을 Hermes에 설치해 줘.
 참고 자료와 스크립트를 포함한 폴더 전체를 설치하고, 스킬 목록에 표시되는지 확인해 줘.
 ```
