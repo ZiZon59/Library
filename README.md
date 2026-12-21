@@ -1,12 +1,20 @@
 # Library
 
+## 프로그램
+
+| 프로그램 | 용도 | 자료 |
+| --- | --- | --- |
+| [Freefall](programs/freefall/) | 화면을 보고 데스크톱 작업을 수행하는 AI 에이전트 | Windows x64 공식 다운로드 및 검증 안내 |
+
+## 스킬
+
 [스킬 모음](skills/)에서 필요한 스킬을 골라 사용하세요. 새 스킬은 `skills/<스킬명>/` 폴더에 `SKILL.md`와 관련 자료를 함께 넣습니다.
 
 | 스킬 | 용도 |
 | --- | --- |
 | [egui-design-system](skills/egui-design-system/) | Rust egui 앱의 화면 구성, 테마 설계, UI 검토 |
 
-## Hermes에 설치하기
+### Hermes에 egui-design-system 설치하기
 
 아래 요청을 복사해 Hermes에 붙여 넣으세요.
 
