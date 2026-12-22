@@ -27,7 +27,7 @@
 다음은 사용자가 저장소 루트에서 보낼 첫 메시지 예시다. 파일명과 경로는 배치 예시이므로 실제 경로로 바꾼다. 기존 지침을 덮어쓰지 않고 별도 파일로 두었다면 그 파일의 실제 경로를 지정한다.
 
 ```text
-먼저 ./AGENTS.md를 열어 읽고 ./materials/Markdown/Markdown-UI.pptx와 ./materials/DefectReview/DefectReview-UI.pptx를 직접 읽어라.
+먼저 ./materials/Documents/AGENTS.md를 열어 읽고 ./materials/Documents/MDConvertor-UI-Dark.pptx와 ./materials/Documents/DefectReview-UI-Dark.pptx를 직접 읽어라.
 대상은 <저장소 절대 경로>의 <Rust 앱 패키지 또는 실행 파일>이다. 첫 번째 시안은 문서 읽기 탭, 두 번째 시안은 결함 검토 탭에 대응한다.
 재현 자료는 <테스트 데이터 경로>, 캡처와 보고서 위치는 <로컬 증거 경로>다. 이번 범위는 비교·수정 제안·검증이며 코드 변경은 허용하지 않는다.
 읽은 파일 경로, 슬라이드 수와 제목, 대상 앱, 확인한 실행 절차, 미확인 항목을 먼저 보고하라. 두 시안의 상태 매핑을 작성하고 실행 조건이 확인된 항목만 재현하라. 루프는 시작하지 마라.
@@ -123,7 +123,7 @@ D01은 표지다. 아래 각 행의 왼쪽 번호는 다크, 오른쪽 번호는
 아래 예시는 10분 간격, **최대 20회**다. 첫 회는 기본적으로 세션이 실행 가능한 시점에 바로 시작한다. 첫 회도 한 간격 뒤에 시작하려면 끝에 `--later`를 추가한다. 실제 경로로 치환하고 명령 전체를 한 줄로 입력한다.
 
 ```text
-/loop 10m ./AGENTS.md와 ./materials/Markdown/Markdown-UI.pptx 및 ./materials/DefectReview/DefectReview-UI.pptx를 명시적으로 참조하라. 이 세션에서 지정한 Rust 앱과 범위만 대상으로 미검증 상태 비교 → 근거 기반 수정 제안 → 동일 조건 재현 및 제안 검증을 한 회 수행하라. 코드와 PPT는 수정하지 마라. 직전 회차의 차이 ID와 근거를 이어서 기록하고, 지침의 종료 조건에 도달하면 결과를 요약한 뒤 마지막 줄에 LOOP_COMPLETE만 출력하라. --times 20
+/loop 10m ./materials/Documents/AGENTS.md와 ./materials/Documents/MDConvertor-UI-Dark.pptx 및 ./materials/Documents/DefectReview-UI-Dark.pptx를 명시적으로 참조하라. 이 세션에서 지정한 Rust 앱과 범위만 대상으로 미검증 상태 비교 → 근거 기반 수정 제안 → 동일 조건 재현 및 제안 검증을 한 회 수행하라. 코드와 PPT는 수정하지 마라. 직전 회차의 차이 ID와 근거를 이어서 기록하고, 지침의 종료 조건에 도달하면 결과를 요약한 뒤 마지막 줄에 LOOP_COMPLETE만 출력하라. --times 20
 ```
 
 - **매 회** 최신 상태와 이전 기록을 확인한다. 남은 시나리오 또는 가장 영향이 큰 차이부터 비교하고 제안과 검증을 구분한다. 회차, 새 증거, 남은 항목, 다음 검증 대상을 남긴다. 이미 수행한 조작이 파일 생성이나 상태 변경을 일으키면 중복 실행을 피한다.
